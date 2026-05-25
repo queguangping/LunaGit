@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\UnityWork\\works\\TurnBasedGame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C7988ED3-3E56-93B2-44AA-2E444D521841}|Assembly-CSharp.csproj|e:\\unitywork\\works\\turnbasedgame\\assets\\floder\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7988ED3-3E56-93B2-44AA-2E444D521841}|Assembly-CSharp.csproj|solutionrelative:assets\\floder\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7988ED3-3E56-93B2-44AA-2E444D521841}|Assembly-CSharp.csproj|E:\\UnityWork\\works\\TurnBasedGame\\assets\\floder\\battlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7988ED3-3E56-93B2-44AA-2E444D521841}|Assembly-CSharp.csproj|solutionrelative:assets\\floder\\battlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7988ED3-3E56-93B2-44AA-2E444D521841}|Assembly-CSharp.csproj|e:\\unitywork\\works\\turnbasedgame\\assets\\floder\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7988ED3-3E56-93B2-44AA-2E444D521841}|Assembly-CSharp.csproj|solutionrelative:assets\\floder\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "E:\\UnityWork\\works\\TurnBasedGame\\Assets\\Floder\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Floder\\GameManager.cs",
+              "ToolTip": "E:\\UnityWork\\works\\TurnBasedGame\\Assets\\Floder\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Floder\\GameManager.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAnwF4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T17:42:02.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UIManager.cs",
+              "DocumentMoniker": "E:\\UnityWork\\works\\TurnBasedGame\\Assets\\Floder\\UIManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Floder\\UIManager.cs",
+              "ToolTip": "E:\\UnityWork\\works\\TurnBasedGame\\Assets\\Floder\\UIManager.cs",
+              "RelativeToolTip": "Assets\\Floder\\UIManager.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAlwCkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T02:42:35.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BattleController.cs",
+              "DocumentMoniker": "E:\\UnityWork\\works\\TurnBasedGame\\Assets\\Floder\\BattleController.cs",
+              "RelativeDocumentMoniker": "Assets\\Floder\\BattleController.cs",
+              "ToolTip": "E:\\UnityWork\\works\\TurnBasedGame\\Assets\\Floder\\BattleController.cs",
+              "RelativeToolTip": "Assets\\Floder\\BattleController.cs",
+              "ViewState": "AgIAAO4AAAAAAAAAAAArwP8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T13:57:16.868Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
